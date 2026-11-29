@@ -1,32 +1,27 @@
 {
   "interval": [
-    2.4382,
-    2.5274
+    2.3342,
+    3.4351
   ],
-  "sample_size": "18 states",
+  "sample_size": "13 states",
   "raw_data": [
-    2.52,
-    2.51,
-    2.58,
-    2.61,
-    2.52,
-    2.39,
     2.4,
-    2.53,
-    2.52,
-    2.47,
-    2.55,
-    2.56,
-    2.3,
-    2.46,
-    2.43,
-    2.47,
-    2.57,
-    2.3
+    2.7,
+    2.6,
+    4.9,
+    3.1,
+    2.4,
+    2.6,
+    4.6,
+    2.5,
+    2,
+    2.7,
+    1.8,
+    3.2
   ],
-  "parameter_name": "average persons per household per state in the U.S.",
-  "true_value": 2.5582,
+  "parameter_name": "average percent identifying as two or more races per state in the U.S.",
+  "true_value": 3.1137,
   "source": "state_demographics.csv",
-  "contained": false,
-  "day": "2026-11-28"
+  "contained": true,
+  "day": "2026-11-29"
 }
