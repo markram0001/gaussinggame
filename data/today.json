@@ -1,27 +1,24 @@
 {
   "interval": [
-    2.3342,
-    3.4351
+    83.4373,
+    86.7627
   ],
-  "sample_size": "13 states",
+  "sample_size": "10 states",
   "raw_data": [
-    2.4,
-    2.7,
-    2.6,
-    4.9,
-    3.1,
-    2.4,
-    2.6,
-    4.6,
-    2.5,
-    2,
-    2.7,
-    1.8,
-    3.2
+    86.4,
+    84.2,
+    84.1,
+    87.3,
+    83.2,
+    82.2,
+    82.6,
+    86.7,
+    89.5,
+    84.8
   ],
-  "parameter_name": "average percent identifying as two or more races per state in the U.S.",
-  "true_value": 3.1137,
+  "parameter_name": "average percent living in the same house for 1+ years per state in the U.S.",
+  "true_value": 85.2353,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-11-29"
+  "day": "2026-11-30"
 }
