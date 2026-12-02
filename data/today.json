@@ -1,23 +1,33 @@
 {
   "interval": [
-    189520.6674,
-    687485.9993
+    1678321.6374,
+    4321987.2047
   ],
-  "sample_size": "9 states",
+  "sample_size": "19 states",
   "raw_data": [
-    81314,
-    63408,
-    235454,
-    975453,
-    541522,
-    547352,
-    164089,
-    531953,
-    805985
+    4378391,
+    2464164,
+    8404381,
+    851227,
+    1288401,
+    4629611,
+    3075981,
+    1418626,
+    1749464,
+    3028213,
+    11283353,
+    2006358,
+    2284847,
+    470168,
+    750939,
+    3195004,
+    3641812,
+    1133521,
+    948473
   ],
-  "parameter_name": "average total number of firms per state in the U.S.",
-  "true_value": 545254.902,
+  "parameter_name": "average number of housing units per state in the U.S.",
+  "true_value": 2738906.7451,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-01"
+  "day": "2026-12-02"
 }
