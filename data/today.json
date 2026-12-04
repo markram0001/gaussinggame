@@ -1,33 +1,24 @@
 {
   "interval": [
-    1678321.6374,
-    4321987.2047
+    6.7507,
+    11.3893
   ],
-  "sample_size": "19 states",
+  "sample_size": "10 states",
   "raw_data": [
-    4378391,
-    2464164,
-    8404381,
-    851227,
-    1288401,
-    4629611,
-    3075981,
-    1418626,
-    1749464,
-    3028213,
-    11283353,
-    2006358,
-    2284847,
-    470168,
-    750939,
-    3195004,
-    3641812,
-    1133521,
-    948473
+    6,
+    5,
+    10.5,
+    7.8,
+    10.9,
+    10.3,
+    6.1,
+    11.7,
+    15.4,
+    7
   ],
-  "parameter_name": "average number of housing units per state in the U.S.",
-  "true_value": 2738906.7451,
+  "parameter_name": "average percent under age 65 without health insurance per state in the U.S.",
+  "true_value": 9.9588,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-02"
+  "day": "2026-12-04"
 }
