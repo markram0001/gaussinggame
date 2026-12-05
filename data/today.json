@@ -1,24 +1,29 @@
 {
   "interval": [
-    6.7507,
-    11.3893
+    88.0554,
+    90.1979
   ],
-  "sample_size": "10 states",
+  "sample_size": "15 states",
   "raw_data": [
-    6,
-    5,
-    10.5,
-    7.8,
-    10.9,
-    10.3,
-    6.1,
-    11.7,
-    15.4,
-    7
+    88.3,
+    88.5,
+    89.1,
+    83.8,
+    87.1,
+    90.8,
+    91.6,
+    89.7,
+    89.1,
+    91,
+    88.7,
+    89.6,
+    91.4,
+    89.6,
+    88.6
   ],
-  "parameter_name": "average percent under age 65 without health insurance per state in the U.S.",
-  "true_value": 9.9588,
+  "parameter_name": "average percent of households with a computer per state in the U.S.",
+  "true_value": 89.9765,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-04"
+  "day": "2026-12-05"
 }
