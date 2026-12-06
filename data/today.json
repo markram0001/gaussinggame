@@ -1,29 +1,22 @@
 {
   "interval": [
-    88.0554,
-    90.1979
+    63.1853,
+    89.8397
   ],
-  "sample_size": "15 states",
+  "sample_size": "8 states",
   "raw_data": [
-    88.3,
-    88.5,
-    89.1,
-    83.8,
-    87.1,
-    90.8,
-    91.6,
-    89.7,
-    89.1,
-    91,
-    88.7,
-    89.6,
-    91.4,
-    89.6,
-    88.6
+    78.5,
+    60.2,
+    82.6,
+    78.4,
+    46,
+    94.2,
+    90.6,
+    81.6
   ],
-  "parameter_name": "average percent of households with a computer per state in the U.S.",
-  "true_value": 89.9765,
+  "parameter_name": "average percent who identify as White per state in the U.S.",
+  "true_value": 78.0686,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-05"
+  "day": "2026-12-06"
 }
