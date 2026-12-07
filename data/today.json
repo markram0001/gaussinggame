@@ -1,22 +1,24 @@
 {
   "interval": [
-    63.1853,
-    89.8397
+    22465.9972,
+    19483241.2028
   ],
-  "sample_size": "8 states",
+  "sample_size": "10 states",
   "raw_data": [
-    78.5,
-    60.2,
-    82.6,
-    78.4,
-    46,
-    94.2,
-    90.6,
-    81.6
+    39538223,
+    1793716,
+    1084225,
+    3959353,
+    29145505,
+    5893718,
+    11799448,
+    643077,
+    733391,
+    2937880
   ],
-  "parameter_name": "average percent who identify as White per state in the U.S.",
-  "true_value": 78.0686,
+  "parameter_name": "average 2014 population per state in the U.S.",
+  "true_value": 6499005.5098,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-06"
+  "day": "2026-12-07"
 }
