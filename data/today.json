@@ -1,29 +1,23 @@
 {
   "interval": [
-    33086.5037,
-    38932.0296
+    53472.5965,
+    897492.7368
   ],
-  "sample_size": "15 states",
+  "sample_size": "9 states",
   "raw_data": [
-    43761,
-    33366,
-    35567,
-    39278,
-    44496,
-    30694,
-    30783,
-    31713,
-    32637,
-    42745,
-    28178,
-    38226,
-    37625,
-    40003,
-    31067
+    93393,
+    217779,
+    1811544,
+    548439,
+    707975,
+    94960,
+    462232,
+    282704,
+    60318
   ],
-  "parameter_name": "average per‑capita income in USD per state in the U.S.",
-  "true_value": 33743.0588,
+  "parameter_name": "average number of non‑veteran‑owned firms per state in the U.S.",
+  "true_value": 473326,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-08"
+  "day": "2026-12-09"
 }
