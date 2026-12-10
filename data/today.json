@@ -1,23 +1,33 @@
 {
   "interval": [
-    53472.5965,
-    897492.7368
+    1459615.74,
+    3703376.1548
   ],
-  "sample_size": "9 states",
+  "sample_size": "19 states",
   "raw_data": [
-    93393,
-    217779,
-    1811544,
-    548439,
-    707975,
-    94960,
-    462232,
-    282704,
-    60318
+    1867893,
+    977313,
+    2185603,
+    3935041,
+    1480061,
+    9691647,
+    459424,
+    732585,
+    759176,
+    1158071,
+    344397,
+    427871,
+    2358156,
+    2597292,
+    3758798,
+    1739497,
+    4676358,
+    5053106,
+    4846134
   ],
-  "parameter_name": "average number of non‑veteran‑owned firms per state in the U.S.",
-  "true_value": 473326,
+  "parameter_name": "average number of households per state in the U.S.",
+  "true_value": 2367765.6471,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-09"
+  "day": "2026-12-10"
 }
