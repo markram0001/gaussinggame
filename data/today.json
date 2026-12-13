@@ -1,24 +1,22 @@
 {
   "interval": [
-    44421.9536,
-    345984.4464
+    21.2816,
+    23.4934
   ],
-  "sample_size": "10 states",
+  "sample_size": "8 states",
   "raw_data": [
-    306824,
-    45121,
-    76269,
-    133859,
-    725709,
-    105168,
-    35449,
-    194508,
-    42067,
-    287058
+    21.8,
+    22.4,
+    23.6,
+    23.2,
+    24.6,
+    21.2,
+    21.6,
+    20.7
   ],
-  "parameter_name": "average number of women‑owned firms per state in the U.S.",
-  "true_value": 193842.1176,
+  "parameter_name": "average percent of residents under age 18 per state in the U.S.",
+  "true_value": 22.1392,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-12"
+  "day": "2026-12-13"
 }
