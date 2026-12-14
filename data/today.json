@@ -1,22 +1,29 @@
 {
   "interval": [
-    21.2816,
-    23.4934
+    234889.3464,
+    720745.1869
   ],
-  "sample_size": "8 states",
+  "sample_size": "15 states",
   "raw_data": [
-    21.8,
-    22.4,
-    23.6,
-    23.2,
-    24.6,
-    21.2,
-    21.6,
-    20.7
+    431274,
+    303534,
+    1440338,
+    677533,
+    365139,
+    185671,
+    1453450,
+    207767,
+    709287,
+    116157,
+    267594,
+    380690,
+    488061,
+    103776,
+    36988
   ],
-  "parameter_name": "average percent of residents under age 18 per state in the U.S.",
-  "true_value": 22.1392,
+  "parameter_name": "average number of veterans per state in the U.S.",
+  "true_value": 357457.2941,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-13"
+  "day": "2026-12-14"
 }
