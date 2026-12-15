@@ -1,29 +1,30 @@
 {
   "interval": [
-    234889.3464,
-    720745.1869
+    9.3397,
+    17.8853
   ],
-  "sample_size": "15 states",
+  "sample_size": "16 states",
   "raw_data": [
-    431274,
-    303534,
-    1440338,
-    677533,
-    365139,
-    185671,
-    1453450,
-    207767,
-    709287,
-    116157,
-    267594,
-    380690,
-    488061,
-    103776,
-    36988
+    7.4,
+    9.7,
+    6,
+    11.8,
+    11.5,
+    7.2,
+    7.2,
+    22.3,
+    29.4,
+    30.5,
+    10.5,
+    22.4,
+    10.9,
+    6.3,
+    11.4,
+    13.3
   ],
-  "parameter_name": "average number of veterans per state in the U.S.",
-  "true_value": 357457.2941,
+  "parameter_name": "average percent speaking a non‑English language at home per state in the U.S.",
+  "true_value": 14.9843,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-14"
+  "day": "2026-12-15"
 }
