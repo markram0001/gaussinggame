@@ -1,30 +1,24 @@
 {
   "interval": [
-    9.3397,
-    17.8853
+    5.0729,
+    17.4271
   ],
-  "sample_size": "16 states",
+  "sample_size": "10 states",
   "raw_data": [
-    7.4,
-    9.7,
-    6,
+    2.6,
+    9.9,
+    17.1,
+    2.2,
     11.8,
-    11.5,
-    7.2,
-    7.2,
-    22.3,
-    29.4,
-    30.5,
-    10.5,
-    22.4,
-    10.9,
-    6.3,
-    11.4,
-    13.3
+    23.2,
+    27,
+    6.5,
+    8.5,
+    3.7
   ],
-  "parameter_name": "average percent speaking a non‑English language at home per state in the U.S.",
-  "true_value": 14.9843,
+  "parameter_name": "average percent who identify as Black per state in the U.S.",
+  "true_value": 11.8725,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-15"
+  "day": "2026-12-16"
 }
