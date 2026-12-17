@@ -1,24 +1,23 @@
 {
   "interval": [
-    5.0729,
-    17.4271
+    59.3412,
+    79.4144
   ],
-  "sample_size": "10 states",
+  "sample_size": "9 states",
   "raw_data": [
-    2.6,
-    9.9,
-    17.1,
-    2.2,
-    11.8,
-    23.2,
-    27,
-    6.5,
-    8.5,
-    3.7
+    69.4,
+    59.1,
+    46,
+    60.2,
+    79,
+    82.9,
+    70.6,
+    88.1,
+    69.1
   ],
-  "parameter_name": "average percent who identify as Black per state in the U.S.",
-  "true_value": 11.8725,
+  "parameter_name": "average percent who identify as White per state in the U.S.",
+  "true_value": 78.0686,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-16"
+  "day": "2026-12-17"
 }
