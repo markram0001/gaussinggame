@@ -1,20 +1,20 @@
 {
   "interval": [
-    2.3732,
-    2.7735
+    1280960.0222,
+    14852801.9778
   ],
   "sample_size": "6 states",
   "raw_data": [
-    2.49,
-    2.95,
-    2.53,
-    2.57,
-    2.47,
-    2.43
+    2420455,
+    2901347,
+    10303256,
+    17795901,
+    2481314,
+    12499013
   ],
-  "parameter_name": "average persons per household per state in the U.S.",
-  "true_value": 2.5582,
+  "parameter_name": "average accommodation and food services sales in USD per state in the U.S.",
+  "true_value": 13885070.549,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-19"
+  "day": "2026-12-20"
 }
