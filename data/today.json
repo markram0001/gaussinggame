@@ -1,20 +1,22 @@
 {
   "interval": [
-    1280960.0222,
-    14852801.9778
+    26732.6595,
+    195977.0905
   ],
-  "sample_size": "6 states",
+  "sample_size": "8 states",
   "raw_data": [
-    2420455,
-    2901347,
-    10303256,
-    17795901,
-    2481314,
-    12499013
+    3190,
+    311684,
+    85849,
+    41456,
+    71864,
+    203394,
+    47302,
+    126100
   ],
-  "parameter_name": "average accommodation and food services sales in USD per state in the U.S.",
-  "true_value": 13885070.549,
+  "parameter_name": "average number of minority‑owned firms per state in the U.S.",
+  "true_value": 156032.1373,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-20"
+  "day": "2026-12-21"
 }
