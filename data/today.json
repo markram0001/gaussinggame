@@ -1,22 +1,25 @@
 {
   "interval": [
-    26732.6595,
-    195977.0905
+    8.3281,
+    11.0537
   ],
-  "sample_size": "8 states",
+  "sample_size": "11 states",
   "raw_data": [
-    3190,
-    311684,
-    85849,
-    41456,
-    71864,
-    203394,
-    47302,
-    126100
+    14,
+    9.9,
+    7.9,
+    11.9,
+    7.2,
+    9,
+    9.7,
+    9.7,
+    11.1,
+    7.5,
+    8.7
   ],
-  "parameter_name": "average number of minority‑owned firms per state in the U.S.",
-  "true_value": 156032.1373,
+  "parameter_name": "average percent under age 66 with a disability per state in the U.S.",
+  "true_value": 9.1627,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-21"
+  "day": "2026-12-22"
 }
