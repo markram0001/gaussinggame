@@ -1,25 +1,33 @@
 {
   "interval": [
-    8.3281,
-    11.0537
+    254598.5063,
+    588511.0727
   ],
-  "sample_size": "11 states",
+  "sample_size": "19 states",
   "raw_data": [
-    14,
-    9.9,
-    7.9,
-    11.9,
-    7.2,
-    9,
-    9.7,
-    9.7,
-    11.1,
-    7.5,
-    8.7
+    331340,
+    176444,
+    321991,
+    197138,
+    365139,
+    705924,
+    330207,
+    270775,
+    629302,
+    96098,
+    659584,
+    677533,
+    267594,
+    549526,
+    488061,
+    165538,
+    85350,
+    117466,
+    1574531
   ],
-  "parameter_name": "average percent under age 66 with a disability per state in the U.S.",
-  "true_value": 9.1627,
+  "parameter_name": "average number of veterans per state in the U.S.",
+  "true_value": 357457.2941,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-22"
+  "day": "2026-12-23"
 }
