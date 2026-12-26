@@ -1,22 +1,26 @@
 {
   "interval": [
-    21.7318,
-    26.7182
+    5.0458,
+    15.2042
   ],
-  "sample_size": "8 states",
+  "sample_size": "12 states",
   "raw_data": [
-    23.9,
-    25.7,
-    26.3,
-    23.7,
-    29.2,
-    19.1,
-    23.7,
-    22.2
+    10.1,
+    4.7,
+    18.5,
+    5.3,
+    22.6,
+    4.2,
+    6.1,
+    3.7,
+    9.4,
+    26.8,
+    4.1,
+    6
   ],
-  "parameter_name": "average mean travel time to work in minutes per state in the U.S.",
-  "true_value": 24.798,
+  "parameter_name": "average percent foreign‑born per state in the U.S.",
+  "true_value": 9.4059,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-25"
+  "day": "2026-12-26"
 }
