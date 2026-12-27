@@ -1,26 +1,24 @@
 {
   "interval": [
-    5.0458,
-    15.2042
+    58528.9068,
+    73650.8932
   ],
-  "sample_size": "12 states",
+  "sample_size": "10 states",
   "raw_data": [
-    10.1,
-    4.7,
-    18.5,
-    5.3,
-    22.6,
-    4.2,
-    6.1,
-    3.7,
-    9.4,
-    26.8,
-    4.1,
-    6
+    60523,
+    68486,
+    58275,
+    62818,
+    75235,
+    86420,
+    77640,
+    54602,
+    55461,
+    61439
   ],
-  "parameter_name": "average percent foreign‑born per state in the U.S.",
-  "true_value": 9.4059,
+  "parameter_name": "average median household income in USD per state in the U.S.",
+  "true_value": 63097.8627,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-26"
+  "day": "2026-12-27"
 }
