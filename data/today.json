@@ -1,24 +1,20 @@
 {
   "interval": [
-    58528.9068,
-    73650.8932
+    -3.6677,
+    15.2677
   ],
-  "sample_size": "10 states",
+  "sample_size": "6 states",
   "raw_data": [
-    60523,
-    68486,
-    58275,
-    62818,
-    75235,
-    86420,
-    77640,
-    54602,
-    55461,
-    61439
+    24.2,
+    1.8,
+    1.8,
+    2,
+    2.8,
+    2.2
   ],
-  "parameter_name": "average median household income in USD per state in the U.S.",
-  "true_value": 63097.8627,
+  "parameter_name": "average percent identifying as two or more races per state in the U.S.",
+  "true_value": 3.1137,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-27"
+  "day": "2026-12-28"
 }
