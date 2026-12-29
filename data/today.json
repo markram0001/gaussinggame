@@ -1,20 +1,20 @@
 {
   "interval": [
-    -3.6677,
-    15.2677
+    71.8908,
+    85.5092
   ],
   "sample_size": "6 states",
   "raw_data": [
-    24.2,
-    1.8,
-    1.8,
-    2,
-    2.8,
-    2.2
+    81.6,
+    77.3,
+    88.9,
+    71.9,
+    71.9,
+    80.6
   ],
-  "parameter_name": "average percent identifying as two or more races per state in the U.S.",
-  "true_value": 3.1137,
+  "parameter_name": "average percent who identify as White per state in the U.S.",
+  "true_value": 78.0686,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-28"
+  "day": "2026-12-29"
 }
