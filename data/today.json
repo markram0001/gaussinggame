@@ -1,20 +1,25 @@
 {
   "interval": [
-    71.8908,
-    85.5092
+    21446.9389,
+    187645.0611
   ],
-  "sample_size": "6 states",
+  "sample_size": "11 states",
   "raw_data": [
-    81.6,
-    77.3,
-    88.9,
-    71.9,
-    71.9,
-    80.6
+    60622,
+    89967,
+    29983,
+    13688,
+    311684,
+    85849,
+    14440,
+    40507,
+    371588,
+    5578,
+    126100
   ],
-  "parameter_name": "average percent who identify as White per state in the U.S.",
-  "true_value": 78.0686,
+  "parameter_name": "average number of minority‑owned firms per state in the U.S.",
+  "true_value": 156032.1373,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2026-12-29"
+  "day": "2026-12-30"
 }
