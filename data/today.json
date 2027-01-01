@@ -1,24 +1,27 @@
 {
   "interval": [
-    13356.0918,
-    63710.3962
+    28.3094,
+    34.5829
   ],
-  "sample_size": "10 states",
+  "sample_size": "13 states",
   "raw_data": [
-    35826.11,
-    44742.7,
-    53624.76,
-    61.05,
-    55518.93,
-    4842.36,
-    103641.89,
-    76824.17,
-    1033.81,
-    9216.66
+    28.6,
+    28.8,
+    25.5,
+    36,
+    27.3,
+    29.1,
+    39.7,
+    38,
+    39.3,
+    33.7,
+    28.1,
+    25.5,
+    29.2
   ],
-  "parameter_name": "average land area per state in the U.S.",
-  "true_value": 69253.0478,
+  "parameter_name": "average percent with a bachelor’s degree or higher per state in the U.S.",
+  "true_value": 31.7686,
   "source": "state_demographics.csv",
-  "contained": false,
-  "day": "2026-12-31"
+  "contained": true,
+  "day": "2027-01-01"
 }
