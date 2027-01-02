@@ -1,27 +1,25 @@
 {
   "interval": [
-    28.3094,
-    34.5829
+    79.8861,
+    83.9503
   ],
-  "sample_size": "13 states",
+  "sample_size": "11 states",
   "raw_data": [
-    28.6,
-    28.8,
-    25.5,
-    36,
-    27.3,
-    29.1,
-    39.7,
-    38,
-    39.3,
-    33.7,
-    28.1,
-    25.5,
-    29.2
+    83.4,
+    84.8,
+    78.6,
+    80.8,
+    82.8,
+    81.8,
+    85,
+    76,
+    86.4,
+    81.3,
+    80.2
   ],
-  "parameter_name": "average percent with a bachelor’s degree or higher per state in the U.S.",
-  "true_value": 31.7686,
+  "parameter_name": "average percent of households with internet access per state in the U.S.",
+  "true_value": 82.0451,
   "source": "state_demographics.csv",
   "contained": true,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
 }
